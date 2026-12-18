@@ -29,7 +29,8 @@ return [
 
     'faraz_sms' => [
         'driver' => FarazSMS::class,
-        'token' => env('FARAZ_SMS_TOKEN'),
-        'default_from_number' => env('FARAZ_SMS_DEFAULT_FROM_NUMBER', '+983000505'),
+        'api_key' => env('FARAZ_SMS_API_KEY'),
+        'default_from_number' => env('FARAZ_SMS_DEFAULT_FROM_NUMBER', '90008361'),
+        'number_format' => env('FARAZ_SMS_NUMBER_FORMAT', 'english'),
     ],
 ];
